@@ -20,6 +20,6 @@ Her iki sanal makinede `ip a` komutu ile IPv4 adresleri doğrulandı (`vm-sunucu
 
 ```bash
 ping -c 3 10.182.139.135
-'''
+```
 ![İstemci Ağ ve UFW Test Çıktıları](ss/istemci-testler.png)
 ![Sunucu UFW Durumu](ss/sunucu-ufw.png)
